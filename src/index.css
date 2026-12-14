@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #040208;
+    --bg-secondary: #1a0638;
+    --accent-violet: #7c2ae8;
+    --highlight-purple: #a855f7;
+    --text-primary: #ffffff;
+    --text-lavender: #e2d4ff;
+  }
+
+  html {
+    background-color: #040208;
+    color: #ffffff;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #040208;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-mono-tech {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes orbitSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fadeUpIn {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+
+.animate-orbit {
+  animation: orbitSpin 24s linear infinite;
+}
+
+.animate-fade-up {
+  animation: fadeUpIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-up-delay-1 {
+  opacity: 0;
+  animation: fadeUpIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.15s forwards;
+}
+
+.animate-fade-up-delay-2 {
+  opacity: 0;
+  animation: fadeUpIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
+}
+
+.animate-fade-up-delay-3 {
+  opacity: 0;
+  animation: fadeUpIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.45s forwards;
+}
+
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(26, 6, 56, 0.72) 0%,
+    rgba(7, 3, 15, 0.88) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.bg-certificate-backdrop {
+  background-color: #040208;
+  background-image:
+    radial-gradient(circle at 0% 0%, rgba(124, 42, 232, 0.34) 0%, transparent 36%),
+    radial-gradient(circle at 100% 0%, rgba(91, 24, 201, 0.3) 0%, transparent 34%),
+    radial-gradient(circle at 0% 55%, rgba(124, 42, 232, 0.18) 0%, transparent 32%),
+    radial-gradient(circle at 100% 60%, rgba(168, 85, 247, 0.2) 0%, transparent 34%),
+    radial-gradient(circle at 50% 100%, rgba(59, 13, 122, 0.32) 0%, transparent 45%);
+}
+
+.neon-violet-glow {
+  box-shadow:
+    0 0 32px -8px rgba(139, 46, 255, 0.5),
+    0 0 64px -16px rgba(181, 107, 255, 0.3);
+}
+
+.gold-violet-glow {
+  box-shadow:
+    0 0 40px -8px rgba(250, 204, 21, 0.32),
+    0 0 70px -15px rgba(139, 46, 255, 0.45);
+}
+
+.text-gradient-violet {
+  background: linear-gradient(135deg, #ffffff 0%, #dcd0ff 45%, #b56bff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #fff7d6 0%, #fde047 45%, #f59e0b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-grid-futuristic {
+  background-image:
+    linear-gradient(to right, rgba(139, 46, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(139, 46, 255, 0.08) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
